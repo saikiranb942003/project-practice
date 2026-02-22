@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: '#2563EB'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-gray-100">
+
+    <header class="bg-white shadow">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+
+            <div class="text-2xl font-bold text-brand">
+                MyLogo
+            </div>
+
+            <nav class="hidden md:flex gap-6 text-gray-700 font-medium">
+                <a href="" class="hover:text-blue-600">Home</a>
+                <a href="" class="hover:text-blue-600">About</a>
+                <!-- <a href="" class="hover:text-blue-600">Services</a> -->
+                <!-- <a href="" class="hover:text-blue-600">Contact</a> -->
+
+                <div class="relative group">
+                    <span class="cursor-pointer hover:text-brand">Services</span>
+                    <div
+                        class="absolute opacity-0 group-hover:opacity-100 transition bg-black text-white text-sm px-3 py-2 rounded  mt-2 ">
+                        our premium services
+                    </div>
+                </div>
+
+                <div class="relative">
+                    <button class="hover:text-brand" onclick="toggleDropdown()">
+                        More ▾
+                    </button>
+
+                    <div id="dropdown" class="hidden right-0 absolute bg-white mt-2 border rounded shadow">
+                        <a href="#" class="block px-4 py-2 hover:bg-gray-100">Profile</a>
+                        <a href="#" class="block px-4 py-2  hover:bg-gray-100">Settings</a>
+                    </div>
+                </div>
+            </nav>
+
+            <button onclick="openModal()"
+                class="hidden md:block  bg-brand text-white px-4 py-2 hover:bg-brand/90 transition rounded">
+                Login
+            </button>
+
+
+
+            <button class="md:hidden text-gray-700 text-2xl">
+                ☰
+            </button>
+        </div>
+    </header>
+
+
+    <section class="mx-auto px-6 py-12">
+
+        <h2 class="text-3xl font-bold text-center mb-8">
+            Features
+        </h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="bg-white p-6 rounded shadow">
+
+                <h3 class="text-xl font-semibold mb-2">Card one</h3>
+                <p class="text-gray-600">Lorem ipsum dolor sit amet.</p>
+            </div>
+
+            <div class="bg-white p-6 rounded shadow">
+
+                <h3 class="text-xl font-semibold mb-2">Card two</h3>
+                <p class="text-gray-600">Lorem ipsum dolor sit amet.</p>
+            </div>
+
+            <div class="bg-white p-6 rounded shadow">
+
+                <h3 class="text-xl font-semibold mb-2">Card three</h3>
+                <p class="text-gray-600">Lorem ipsum dolor sit amet.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-white py-12">
+        <div class="mx-auto px-6">
+
+            <h2 class="text-3xl font-bold text-center mb-8">
+                Pricing plans
+            </h2>
+
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <div class="border rounded-lg p-6 text-center">
+
+                    <h3 class="text-xl font-semibold mb-2">
+                        Basic
+                    </h3>
+
+                    <p class="text-4xl font-bold mb-4">$9</p>
+
+                    <ul class="text-gray-600 mb-6 space-y-2">
+                        <li>User</li>
+                        <li>Projects</li>
+                        <li>Email support</li>
+                    </ul>
+
+                    <button class="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700">
+                        Choose Plan
+                    </button>
+                </div>
+
+                <div class="border-2 border-blue-600 rounded-lg p-6 text-center">
+
+                    <h3 class="text-xl font-semibold mb-2">
+                        Basic
+                    </h3>
+
+                    <p class="text-4xl font-bold mb-4">$12</p>
+
+                    <ul class="text-gray-600 mb-6 space-y-2">
+                        <li>User</li>
+                        <li>Projects</li>
+                        <li>Email support</li>
+                    </ul>
+
+                    <button class="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700">
+                        Choose Plan
+                    </button>
+                </div>
+
+                <div class="border rounded-lg p-6 text-center">
+
+                    <h3 class="text-xl font-semibold mb-2">
+                        Basic
+                    </h3>
+
+                    <p class="text-4xl font-bold mb-4">$50</p>
+
+                    <ul class="text-gray-600 mb-6 space-y-2">
+                        <li>User</li>
+                        <li>Projects</li>
+                        <li>Email support</li>
+                    </ul>
+
+                    <button class="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700">
+                        Choose Plan
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="modal"
+    class="hidden fixed inset-0 bg-black/50 flex items-center justify-center "
+    >
+        <div
+        class="bg-white w-full max-w-md rounded-lg p-6 relative"
+        >
+            <button onclick="closeModal()"
+            class="absolute text-xl text-gray-500 top-3 right-3"
+            >
+                x
+            </button>
+            <h2 class="text-2xl font-bold mb-4 text-center">Login</h2>
+             
+            <form class="space-y-4">
+
+                <input type="email" placeholder="Email"
+                class="w-full border rounded px-3 py-2 focus:ring-2 focus:ring-brand outline-none"
+                >
+
+                <input type="password" placeholder="Password"
+                class="w-full border rounded px-3 py-2 focus:ring-2 focus:ring-brand outline-none"
+                >
+
+                <button
+                class="w-full bg-brand text-white py-2 rounded hover:bg-brand/90 transition"
+                >
+                    Sign In
+                </button>
+            </form>
+         </div>
+    </div>
+
+    <footer class="bg-gray-800 text-white mt-12">
+
+        <div class="mx-auto px-6 py-4 flex justify-between items-center">
+            <p class="text-sm">2026 MyCompany. All rights reserved.</p>
+
+
+            <div class="flex gap-4 text-sm">
+                <a href="" class="hover:text-gray-300">Privacy</a>
+                <a href="" class="hover:text-gray-300">Terms</a>
+                <a href="" class="hover:text-gray-300">Support</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function openModal() {
+            document.getElementById('modal').classList.remove('hidden');
+        }
+
+        function closeModal() {
+            document.getElementById('modal').classList.add('hidden');
+        }
+
+        function toggleDropdown() {
+            document.getElementById('dropdown').classList.toggle('hidden');
+        }
+    </script>
+
+</body>
+
+</html>

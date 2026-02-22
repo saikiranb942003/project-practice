@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       body {
+        margin: 0 auto;
+       }
+
+       .box {
+        height: 50vw;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+       }
+        .btn {
+
+            width: 200px;
+            height: 50px;
+            background-color: aliceblue;
+            /* transition-property: transform;
+            transition-duration: 0.3s;
+            transition-timing-function: ease;
+            transition-delay: 0s; */
+
+            /* transition: transform 0.3s ease 0s; */
+            transition: all 0.3s;
+
+        }
+        .btn:hover {
+            transform: translateY(-10px);
+            background-color: blueviolet;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <div class="box"><button class="btn">Click Me</button></div>
+    
+</body>
+</html>

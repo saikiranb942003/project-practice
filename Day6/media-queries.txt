@@ -1,0 +1,65 @@
+// syntax of media queries
+-> basic syntax
+@media (condition) {
+    // css rules
+}
+
+-> media queries apply css only when the condition is true 
+
+// common conditions 
+// width based 
+@media (max-width:768px) {}
+@media (min-width:768px) {}
+
+// Combined Conditions
+@media (min-width:768px) and (max-width:1023px) {}
+
+// media type 
+@media screen and (min-width: 768px) { }
+Usually screen is optional and omitted.
+
+// max-width vs min-width
+// max-width (Desktop -> Mobile)
+
+@media (max-width:768px) {
+    body{
+        color:red;
+    }
+}
+
+Apply styles up to 768px
+Used when shrinking layout
+
+//Characteristics
+Desktop-first approach
+Harder to maintain
+More overrides
+
+// min-width (mobile -> desktop) // best 
+@media (min-width: 768px) {
+  body {
+    background: blue;
+  }
+}
+
+Apply styles from 768px and above
+Used when expanding layout
+// Characteristics
+Mobile-first
+Cleaner CSS
+Fewer overrides
+Better performance 
+
+// Common Breakpoints
+mobile -> < 768px
+tablet ->  >= 768px 
+small laptop  >=1024px 
+desktop   >= 1200px 
+large screens >= 1440px 
+
+
+
+
+
+
+

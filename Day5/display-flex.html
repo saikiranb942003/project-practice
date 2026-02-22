@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box1 {
+            width: 400px;
+            height: 100px;
+            background-color: red;
+            color: white;
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .box2 {
+            width: 400px;
+            height: 100px;
+            background-color: green;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .box3 {
+            width: 400px;
+            height: 100px;
+            background-color: rgb(209, 209, 90);
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .box4 {
+            width: 400px;
+            height: 100px;
+            background-color: blue;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+
+        /* to display flex justify-content: center; */
+        /* .container{
+            display: flex;
+            justify-content: center;
+        } */
+
+        /* to display the items :vertical and in center  */
+
+        /* .container {
+            width: 600px;
+            height: 600px;
+            background-color: grey;
+            display: flex;
+            flex-direction: column;
+            align-items: center;  
+        } */
+
+
+        /* to display space between items */
+        /* .container {
+            display: flex;
+             justify-content: space-between; 
+        }  */
+
+        /* to display items :vertical and space betweem them it need height */
+        /* .container {
+            background-color: grey;
+            height: 800px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+        }  */
+
+        /* to display the justify-content: space-between the items  */
+        /* .container {
+            width: 100vw;
+            height: 600px;
+            background-color: grey;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            
+        } */
+
+        /* to display space-around of the items : 
+        the space is created between and around the items 
+        equal space around each item
+        space between items is double the space at the edges
+        */
+        /* .container {
+            width: 100vw;
+            height: 600px;
+            background-color: grey;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            
+        } */
+
+
+        /* to display space evenly between the items 
+           equal space everywhere 
+           space at the edges equals space between items
+          */
+        /* .container {
+            width: 100vw;
+            height: 600px;
+            background-color: grey;
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+
+        } */
+
+
+        /* justify-content: flex-start : items start from the beginning of the container 
+
+        
+        */
+        /* .container {
+            width: 100vw;
+            height: 600px;
+            background-color: grey;
+            display: flex;
+            justify-content: flex-start;
+
+        } */
+
+
+        /* justify-content: flex-end : items move to the end of the container 
+
+        
+        */
+        /* .container {
+            width: 100vw;
+            height: 600px;
+            background-color: grey;
+            display: flex;
+            justify-content: flex-end;
+
+        } */
+
+        /* flex-wrap : controls whether flex items stay in one line or wrap to the next line 
+        when there is not enough space
+        
+        */
+        /* .container {
+            width: 60vw;
+            height: 600px;
+            background-color: grey;
+            display: flex;
+            flex-wrap: wrap;
+           
+        }  */
+
+        /* flex=wrap: nowrap: all items stay on one line, 
+       even if they overflow nowrap(default) , items do nit move to next line
+       items shrink to fit
+       */
+        /* .container {
+            width: 50vw;
+            height: 600px;
+            background-color: grey;
+            display: flex;
+            flex-wrap: nowrap;
+           
+        }  */
+
+        /* flex-grow: controls how much an item grows when extra space is avilable
+           flex-grow: 0 -> items will not grow -> 0 is the initial value 
+           flex-shrink: 1 -> items can shrink smaller than their flex-basis
+           flex-basis : item should have base size of auto (starting width)
+        */
+
+        /* flex-grow */
+
+        .container {
+            width: 100vw;
+            height: 600px;
+            background-color: grey;
+            display: flex;
+
+
+        }
+
+        .box1 {
+            flex-grow: 3;
+           
+        }
+
+        .box2 {
+            flex-grow: 1;
+           
+        }
+
+        .box4 {
+            flex-grow: 1;
+            
+        }
+
+        /* flex-shrink */
+        /* .container {
+            width: 20vw;
+            height: 600px;
+            background-color: grey;
+            display: flex;
+            
+           
+        } 
+        .box2{
+            flex-shrink: 1;
+        }
+        .box1{
+            flex-shrink: 2;
+        }
+         .box3{
+            flex-shrink: 1;
+        }
+         .box4{
+            flex-shrink: 1;
+        } */
+
+
+        /* align-self: 
+        align the items individually 
+        values like auto, flex-start, flex-end, center and strech
+        overrides the align-items value of the container
+        align-items: strech (default) value
+
+         
+        */
+        /* .container {
+            width: 100vw;
+            height: 600px;
+            background-color: grey;
+            display: flex;
+            
+           
+        } 
+
+        .box1{
+            align-self: flex-end;
+        }
+        .box2{
+            align-self: flex-start;
+        }
+        .box3{
+            align-self: center;
+        }
+        .box4{
+            align-self: auto;
+        } */
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="box1">
+            Item 1
+        </div>
+        <div class="box2">
+            Item 2
+        </div>
+        <div class="box3">
+            Item 3
+        </div>
+
+        <div class="box4">
+            Item 9
+        </div>
+    </div>
+
+    <!-- <div class="container-2">
+        <div class="box4">
+            Item 4
+        </div>
+        <div class="box5">
+            Item 5
+        </div>
+        <div class="box6">
+            Item 6
+        </div>
+    </div> -->
+</body>
+
+</html>

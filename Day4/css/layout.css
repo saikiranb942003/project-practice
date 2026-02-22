@@ -1,0 +1,43 @@
+.cards-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 40px;
+    justify-items: center;
+}
+
+.gallery-section .cards-section {
+    /* display: grid;
+    height: 862px;
+    gap: 24px;
+    /* display: flex; 
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 862px; */
+
+    display: grid;
+   grid-template-columns: 1fr 1fr 1fr;
+    gap: 24px;
+   height: 862px;
+    /* width: 100vw; */
+    /* max-width: 1232px; */
+    justify-items: center;
+}
+
+.testimonial-section .cards-section {
+    display: grid;
+    /* gap: 40px; */
+}
+
+.contact-section .contact-section-content {
+    /* display: grid; */
+    /* gap: 40px; */
+    width: 1232px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    /* align-items: center; */
+    
+    height: 232px;
+    gap: 142px;
+}

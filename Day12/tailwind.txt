@@ -1,0 +1,191 @@
+
+
+
+
+
+// Customizing Tailwind (tailwind.config.js)
+
+Tailwind is config-driven
+
+There are two common setups
+
+// CDN setup
+
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {}
+    }
+  }
+</script>
+
+// cli setup
+
+bash : npx tailwindcss init 
+
+creates :
+// tailwind.config.js
+module.exports = {
+  content: ['./src/**/*.{html,js}'],
+  theme: {
+    extend: {}
+  },
+  plugins: [],
+}
+
+
+// Extending Colors
+-> You keep Tailwind defaults AND add your own brand system.
+
+// add brand colors 
+
+extend: {
+    colors: {
+        brand: '#2563EB',
+        primary: '#0F172A',
+        accent: '#F97316'
+    }
+}
+
+usuage :
+text-brand
+bg-primary
+border-accent 
+hover:bg-brand
+
+// Extending Fonts
+
+1. add font 
+<link href="https://fonts.googleapis.com/css2?family=Inter&display=swap" rel="stylesheet">
+
+2. Configure Tailwind
+extend: {
+    fontFamily: {
+        sans: ['Inter', 'sans-serif'],
+        heading: ['Poppins', 'sans-serif']
+    }
+}
+
+usuage:
+<h1 class="font-heading">Title</h1>
+<p class="font-sans">Body text</p>
+
+// Extending Spacing
+Tailwind spacing uses a scale system
+
+extend: {
+  spacing: {
+    18: '4.5rem',
+    22: '5.5rem',
+    128: '32rem'
+  }
+}
+
+// usuage
+p-18
+m-22
+w-128
+
+-> Perfect for design systems
+-> No random CSS values
+
+// Hover, Focus & Active States
+
+state:utility
+
+// Hover : Applied when the mouse is over an element
+<button class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded">
+  Hover Me
+</button>
+
+// Focus: Triggered when an element is selected (keyboard or click)
+<input 
+class=" border border-gray-300 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 p-2 rounded"
+>
+
+Why focus matters
+
+Accessibility
+
+Keyboard navigation
+
+Forms UX
+
+Tailwind encourages accessible focus styles, unlike Bootstrap where focus is often overridden.
+
+// active : applied while clicking tapping 
+<button class="bg-blue-600 active:bg-blue-800">
+click Me
+</button>
+
+used for: 
+buttons 
+links 
+mobile taps
+
+// Built-in animations
+
+<div class="animate-bounce">Bounce</div>
+<div class="animate-pulse">Pulse</div>
+<div class="animate-spin">Loading</div>
+
+-> tailwind animations are utility based not keyframe heavy
+
+// Borders
+
+Border width: 
+border
+border-2
+border-4
+
+Border color:
+border-gray-300
+border-blue-600
+
+Border radius:
+rounded
+rounded-md
+rounded-lg
+rounded-full
+
+// dark mode basics 
+tailwind supports class-based dark mode 
+
+enable dark mode 
+darkMode: 'class'
+
+usuage: 
+<body class='dark'>
+
+// apply dark styles 
+<div class='bg-white dark:bg-gray-900 text-black dark:text-white'>
+Dark mode content 
+</div>
+
+// button 
+<button class="bg-blue-600 dark:bg-blue-400">
+button 
+</button>
+
+// Reusable Components Approach
+
+1. Extract components
+
+<button 
+class="px-4 py-2 rounded bg-blue-600 text-white hover:bg-blue-700 transition">
+button
+</button>
+
+reuse everywhere 
+
+
+2. Utility composition
+
+use @apply (cli only)
+
+.btn-primary {
+    @apply px-4 py-2 rounded bg-blue-600 text-white 
+    hover:bg-blue-700 trnsition;
+}
+
+

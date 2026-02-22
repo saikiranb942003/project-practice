@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      background-color: grey;
+      margin: 0;
+    }
+
+    .main-container {
+      min-height: 100vh;
+    
+      display: flex;
+      flex-direction: column;
+      /* align-items: center; */
+      justify-content: space-between;
+    }
+
+    html {
+      font-size: 14px;
+    }
+
+    header {
+      background-color: aquamarine;
+      text-align: center;
+    }
+
+    .container {
+     
+      display: flex;
+      flex-direction: column;
+    }
+
+    .box1,
+    .box2,
+    .box3 {
+      border: 2px solid black;
+      width: 300px;
+      text-align: center;
+      height: 100px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto;
+
+    }
+
+    .box1 {
+      background-color: burlywood;
+    }
+
+    .box2 {
+      background-color: cadetblue;
+
+    }
+
+    .box3 {
+      background-color: tomato;
+    }
+
+    footer {
+      background-color: blueviolet;
+      text-align: center;
+    }
+
+
+    @media (min-width:768px) {
+      html {
+        font-size: 16px;
+      }
+
+      .container {
+        flex-direction: row;
+      }
+    }
+
+    @media (min-width:1024px) {
+      html {
+        font-size: 18px;
+      }
+
+      .container {
+        flex-direction: row;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="main-container">
+    <header>
+      <h1>This is header</h1>
+    </header>
+
+    <div class="container">
+      <div class="box1">card 1</div>
+      <div class="box2">card 2</div>
+      <div class="box3">Card 3</div>
+    </div>
+
+    <footer>
+      <h2>This is footer</h2>
+    </footer>
+  </div>
+</body>
+
+</html>

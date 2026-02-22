@@ -1,0 +1,62 @@
+// html5 structure and semantics 
+
+// html5 
+-> html5 is the latest major version of html (hyper text markup language) used to structure and present 
+content on the web 
+
+// What is HTML5 Structure?
+-> html5 structure refers to how a web page is organised using meaningful elements 
+-> a well structured html5 page look like this 
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title > My website</title>
+    </head>
+<body>
+    <header>
+        <nav> Navigation </nav>
+    </header>
+
+    <main>
+        <section>
+            <article>
+                content
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        Footer content
+    </footer>
+</body>
+</html> 
+
+this structure is 
+-> human readable 
+-> machine understandble 
+-> seo friendly
+-> accessible 
+
+// What is Semantic HTML? 
+-> definition : Semantic HTML means using HTML elements that clearly describe their meaning and purpose.
+semantic : meaning 
+
+// Non-Semantic Elements
+These tell nothing about content meaning 
+<div> </div>
+<span></span> 
+
+semantic elements : 
+these clearly define what the content is 
+<header></header>
+<nav></nav>
+<main></main>
+<section></section>
+<footer></footer>
+
+
+
+
+

@@ -1,0 +1,71 @@
+// responsive images 
+-> responsvive images adapt to different screen sizes and container widths without breaking layouts or 
+losing quality 
+// a responsive image 
+-> scales with its parent 
+-> never overflows its container 
+-> maintains its aspect ratio 
+-> loads effieciently 
+
+// without reponsive handling 
+-> images overflows on small screens 
+-> layout breaks 
+-> horizontal scroll appers 
+-> poor mobile ux 
+-> slower experience 
+
+2. avoid image overflow 
+-> core rule 
+img {
+    max-width:100%;
+    height:auto;
+}
+max-width : img never exceeds parent width 
+height : keeps correct aspect ratio 
+
+// handling images inside containers 
+.card {
+    width:100%;
+}
+.card img {
+    display:block;
+}
+
+display: block removes unwanted bottom whitespace 
+
+// responsive typography 
+-> text that is readble on all screens 
+-> scales smoothly 
+-> doesnt require zooming 
+
+// techniques for responsive typography 
+-> rem units 
+html {
+    font-size:16px;
+}
+
+h1 {
+    font-size: 2 rem;
+}
+change root font size -> entire site scales 
+
+3. clamp() 
+-> modern and fluid 
+h1 {
+    font-size: clamp(1.5rem, 5vw, 3rem)
+}
+-> automatically scales between min and max 
+
+// common image and typography mistakes 
+-> fixed image widths 
+-> no max-width: 100%
+-> using only px for fonts 
+-> text too small on mobile 
+-> images streching vertically 
+
+
+
+
+
+
+

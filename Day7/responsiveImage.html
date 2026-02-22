@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: grey;
+        }
+
+        .box {
+            max-width: 400px;
+           background-color: aliceblue;
+            /* height: 100vh; */
+            /* min-width: 50%; */
+            border: 2px solid black;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        html {
+            font-size: 14px;
+        }
+
+        .box h1 {
+            font-size: 2rem;
+            margin: 1rem;
+        }
+
+        .box p {
+            font-size: 1rem;
+            margin: 1rem;
+            line-height: 1.6;
+        }
+
+        @media (min-width:768px) {
+            html {
+                font-size: 16px;
+            }
+            .box {
+                max-width: 500px;
+            }
+        }
+
+        @media (min-width:1024px) {
+            html {
+                font-size: 18px;
+            }
+            .box {
+                max-width: 600px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box">
+        <img src="baccarat.jpg" alt="gem-icon">
+        <h2>Responsive Card</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Similique pariatur reprehenderit deleniti id, ea in
+            quo incidunt repellendus adipisci non. Repellendus necessitatibus quo sunt corrupti suscipit ea quia porro
+            aperiam.</p>
+    </div>
+</body>
+
+</html>

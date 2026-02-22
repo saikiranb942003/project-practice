@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        section {
+            height: 50vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+     @keyframes slideInLeft {
+        from {
+            transform: translateX(-300px);
+        }
+
+        to {
+            transform: translateX(0);
+        }
+     }
+
+     .heading-1 {
+        /* animation-name: slideInLeft;
+        animation-duration: 2s;
+        animation-timing-function: ease-in;
+        animation-delay: 0s;
+        animation-iteration-count: 1;
+        animation-direction: normal; 
+        animation-fill-mode: backwards; */
+
+        animation: slideInLeft 2s ease-in 0s 1 normal both;
+
+        transform: translateX(-150px);
+     }
+    </style>
+</head>
+<body>
+    <section>
+        <h1 class="heading-1">Hello world</h1>
+    </section>
+</body>
+</html>

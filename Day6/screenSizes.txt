@@ -1,0 +1,109 @@
+// devices and screen sizes 
+-> small phones     320px-375px
+medium phones       375-414px
+large phones        414-480px
+tablets(portrait)              600-768px
+tablets(landscape)            768-1024px
+laptops                      1024-1440px
+desktops                     1440-1920px
+large screens               1920px
+
+
+// viewport:
+-> the viewport is the visible area of the browser 
+<meta name="viewport" content="width=device-width", initial-scale=1.0">
+
+this tells the browser:
+match screen width
+do not scale content artificially 
+
+2. resolution and css pixels 
+-> device resolution is not css width
+-> High-DPI devices use device pixel ratio (DPR)
+-> CSS works with logical pixels, not hardware pixels 
+
+3. Orientation
+-> Portrait → height > width
+-> Landscape → width > height 
+
+
+// Core Concepts of Responsive Design
+1. Flexible Layouts
+-> Use relative units instead of fixed sizes.
+eg: 
+// bad
+.container {
+  width: 1200px;
+}
+
+// good
+.container {
+  max-width: 1200px;
+  width: 100%;
+}
+
+2.fluid units 
+use vh,vw,rem,em, clamp()
+eg:
+h1{
+    font-size: clamp(24px,5vw,48px);
+}
+
+3.Flexible Images & Media
+-> Images should never overflow.
+eg:
+img{
+    max-width:100%;
+    height:auto;
+}
+
+4.media queries
+-> Apply styles based on screen size.
+@media (max-width:768px) {
+    .layout{
+        flex-direction:column;
+    }
+}
+
+
+// mobile first concept 
+-> 
+//What Is Mobile-First?
+Mobile-first means: Design and build for small screens first, then enhance for larger screens.
+Instead of:Designing desktop → shrinking to mobile
+You do:Design mobile → expand to tablet → desktop
+
+//Why Mobile-First Is Important
+-> Majority of users are on mobile
+-> Forces focus on essential content
+-> Better performance
+-> Aligns with Google’s mobile-first indexing
+-> Cleaner, simpler design
+
+// Mobile-First CSS Example
+
+//mobile:
+body{
+    font-size:16px;
+
+}
+.nav{
+    display:none;
+}
+
+//Tablet
+@media (min-width:768px) {
+    .nav{
+        display:flex;
+    }
+}
+
+//Desktop
+@media (min-width:1024px) {
+    .layout{
+        display:grid;
+        grid-template-column:1fr 3fr;
+    }
+}
+
+

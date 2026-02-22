@@ -1,0 +1,143 @@
+// accessibility basics 
+-> it means desigining websites and apps so everyone can use them 
+including people with visual, hearing, motor, and cognitive disabilities 
+-> it helps screen reader users(blind) 
+-> keyboard-only users
+-> learning disabilities
+ -> accessbility is not optional its a good ux for evryone 
+
+// alt attribute (alt) - images
+-> alt (alternative text) describes an image in words so scrreen readers can read it aloud
+<img src="dog.jpg" alt="golden retriever playing with a ball>
+-> blind users (screen readers read the alt text) 
+-> users with images disabled
+-> search engines (SEO bonus) 
+
+// labels - form accessbility 
+-> <label > : a label tells users what a form input is for 
+<label for="email"> Email </label>
+<input type="email" id="email">
+
+// ROLES – ARIA Roles 
+-> ARIA roles tell assistive technology what something IS.
+
+// aria (accessible rich internet applications) 
+-> it is a set of special html attributes that help scrren readers and assitive techhnologies
+understand dynamci or custom ui elements that normal html cannot fully describe
+-> aria tells screen readers what something is, what it does, what state is in
+<div role="button">Click Me</div>
+
+-> HTML works great for basic elements: 
+<button>Submit</button>
+<input type="checkbox">
+<nav>Menu</nav> 
+
+-> But modern apps (React, Vue, Angular) often create custom components like: 
+    -> dropdowns
+    -> modals
+    -> tabs
+    -> custom buttons 
+-> Screen readers cannot understand these by default. 
+-> that’s where ARIA comes in.
+-> ARIA provides extra information using attributes that start with: aria
+
+// aria tells assistive tech 
+-> Role : what is this element 
+-> State: is it open, closed, selected, disabled
+-> Property: extra description or relationship 
+
+// aria roles 
+-> an aria role tells screen readers what an element is supposed to be
+<div role="button" > Submit </div>
+// common aria roles 
+-> button role 
+-> eg:
+<div role="button" >
+  Save
+</div>
+
+// landmark roles 
+help users navigate quickly 
+banner -> header 
+navigation -> Navigation menu
+contentinfo -> Footer
+complementary -> Sidebar 
+
+// Modern HTML already provides these:
+<header>
+<nav>
+<main>
+<footer> 
+
+-> So ARIA not required here usually. 
+
+// ARIA States
+-> ARIA states tell what condition an element is in. 
+
+-> aria-expanded
+<button aria-expanded="false">
+  Show Menu
+</button>
+
+Screen reader: “Button, collapsed”
+
+-> aria-checked 
+<div role="checkbox" aria-checked="true"> 
+Accept Terms
+</div>
+
+-> aria-disabled 
+<button aria-disabled="true">
+Submit
+</button>
+
+// aria properties
+-> ARIA properties give extra meaning or relationships.
+-> aria-label
+Used when there is no visible label. 
+<button aria-label="close-dialog">
+close
+</button> 
+
+-> aria-describedby 
+Adds extra description. 
+<input id="email" aria-describedby="emailHelp">
+<p id="emailHelp">
+WE will not share your email
+</p> 
+
+// aria rules 
+-> Use HTML First :  If native HTML exists, DO NOT use ARIA
+// no 
+<div role="button">Submit</div>
+// good 
+<button>Submit</button>
+ 
+-> ARIA Does NOT Add Functionality
+-> does NOT add keyboard support
+-> does NOT add click behavior
+-> does NOT manage focus 
+
+-> Bad ARIA Is Worse Than No ARIA 
+Wrong roles confuse screen readers. 
+
+
+
+
+
+
+
+Use native HTML first whenever possible.
+
+// dont 
+<div role="button" >submit </div>
+
+// do
+<button >Submit</button>
+
+// common aria roles 
+
+
+
+
+

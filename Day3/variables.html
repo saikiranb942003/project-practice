@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS variables</title>
+    <style>
+
+        :root {
+            --color:blue;
+            --seccolor:rgb(160, 160, 234);
+        }
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      .nav {
+          background-color: var(--color);
+      }
+      ul {
+        display: flex;
+      }
+      ul li {
+        list-style: none;
+        padding: 34px;
+      }
+      ul li:first-child {
+        --color: rgb(203, 154, 62);
+        background-color: var(--color);
+      }
+      .container {
+        background-color: var(--seccolor);
+      }
+    </style>
+</head>
+
+<body>
+    <div class="nav">
+        <ul>
+            <li>Home</li>
+            <li>About</li>
+            <li>Concact</li>
+        </ul>
+    </div>
+
+    <div class="container">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint, perferendis. Culpa delectus nulla non quo,
+        possimus, atque amet molestiae, tenetur quas eum impedit velit tempore? Maxime, quo accusamus, nemo beatae
+        libero soluta quos ut est velit ab non modi explicabo nostrum suscipit aut qui praesentium?
+    </div>
+</body>
+
+</html>

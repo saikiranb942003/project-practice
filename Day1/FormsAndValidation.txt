@@ -1,0 +1,21 @@
+// Forms & Validation
+
+// Required Fields 
+<input type="text" required>
+
+//  Basic form structure
+<form action="/login" method="post">
+
+  <label for="email">Email</label>
+  <input id="email" type="email" required>
+
+  <label for="password">Password</label>
+  <input id="password" type="password" required>
+
+  <button type="submit">Login</button>
+
+</form>
+
+
+
+

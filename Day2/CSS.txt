@@ -1,0 +1,130 @@
+// css selectors and specificity
+-> how css decides what wins
+// what are css selectors 
+-> selectors tell the browser which elements to style
+p {color: red;}
+-> “Select all <p> elements and make text red.”
+
+// types of selectors 
+1. Element Selector
+p {font-size: 16px;}
+
+2. class selectors 
+.card {padding: 16px;} 
+<div class="card" > </div>
+
+3. id selector (avoid in css) 
+#header {background: black;}
+-> ids have very high specificity -> hard to override
+
+4. Group selector 
+h1,h2,h3 {
+    font-family: sans-serif;
+}
+
+5. Descendant Selector
+.card p {color: gray;}
+targets <p> inside .card
+
+6.child selector (>) 
+.card > p {color:blue;}
+only direct children , not nested deeper
+
+7. attribute selector 
+input[type="text"] {
+    border: 1px solid blue;
+}
+used in forms and acceesibility
+
+8. psuedo-classes 
+button:hover {background: red;}
+input :focus{outline :none;}
+li: first-child {font-weight: bold;}
+
+9. pseudo-elements 
+p:: first-letter {font-size: 32px;}
+p:: before {content: ""}
+
+// specificity (why css doesnt apply) 
+specificity order (low -> high)
+element(p) 
+Class (.box)
+id (#box)
+Inline style
+!important 
+
+// eg 
+p { color: red; }          
+.text { color: blue; }    
+#title { color: green; }  
+<p id="title" class="text">Hello</p> // green color 
+
+// bad 
+color: red !important;
+Only acceptable for temporary debugging
+
+// best practices
+-> Prefer class selectors
+-> Avoid IDs in CSS
+-> Keep selectors short
+-> Never rely on !important 
+
+// css box model 
+-> every element is a box 
+
+-> box model parts (inside -> outside)
+content -> padding -> border -> margin 
+
+// default box model 
+div {
+    width: 200px;
+    padding: 20px;
+}
+actual size = 240 px (200 + 20 + 20)
+
+the fix : box-sizing: border-box 
+css : 
+* {
+    box-sizing: border-box;
+}
+width includes padding and border 
+-> industry standard 
+
+// margin collapsing 
+h1 { margin-bottom : 40px;}
+p {margin-top: 20px;}
+space = 40px not 60px 
+-> only vertical margins collapse 
+-> padding/ border prevents collapse 
+
+// debug : * { outline: 1px solid red; }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// rules 
+-> use classes, not ids 
+-> always use box-sizing: border-box 
+-> flexbox = alignment 
+-> grid = layout structure 
+-> prefer rem and clamp()
+avoid !important
+-> avoid deep selectors 
+
+
+
+
+
+
+

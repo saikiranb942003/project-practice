@@ -1,0 +1,142 @@
+// BEM 
+As projects grow, CSS usually becomes:
+Hard to understand
+Full of conflicts
+Dependent on HTML structure
+Painful to maintain
+
+Example of bad CSS:
+.container div ul li a span {
+    color: red;
+}
+
+Problems:
+Breaks if HTML changes
+Hard to reuse
+Impossible to scale
+
+// What is BEM?
+BEM = Block – Element – Modifier
+It’s a naming convention that creates:
+Predictable class names
+Independent components
+Scalable CSS
+
+The 3 parts of BEM
+
+// Block
+A standalone component that makes sense on its own.
+Examples:
+card
+navbar
+button
+form
+modal
+
+<div class="card"></div>
+
+// Element
+A part of a block, dependent on the block.
+Syntax:
+block__element
+
+Examples:
+card__title
+card__image
+card__button
+
+<div class="card">
+<h3 class="card__title">Title</h3>
+</div>
+
+// Element must not exist outside its block
+
+// Modifier 
+A variation of a block or element.
+Syntax:
+block--modifier 
+block__element--modifier 
+
+Examples:
+button--primary
+card--featured
+card__title--large
+
+<button class="button button--primary">save </button>
+
+BEM example 
+<article class="card card--featured">
+<img class="card__image" src="img.png" />
+<h2 class="card__title">Product</h2>
+<p class="card__description">Details here </p>
+<button class="card__button card__button--large">
+Buy 
+</button>
+</article>
+
+// css 
+
+.card {
+  padding: 1rem;
+  border-radius: 8px;
+  background: white;
+}
+
+.card--featured {
+  border: 2px solid gold;
+}
+
+.card__title {
+  font-size: 1.5rem;
+}
+
+.card__button {
+  padding: 0.5rem 1rem;
+}
+
+.card__button--large {
+  padding: 1rem 2rem;
+}
+
+No nesting
+No conflicts
+Easy to reuse
+
+Key BEM rules
+One block = one component
+navbar
+sidebar
+footer
+
+Don’t chain blocks
+/* WRONG */
+.header .card {}
+
+/* RIGHT */
+.card {}
+
+// Don’t nest elements inside elements
+ //dont 
+ card__header__title
+ card__title  // correct
+
+ // Don’t use IDs
+#card {}
+BEM is class-only.
+
+Why BEM scales well
+ Problem         BEM Solution
+  
+ CSS conflicts   Unique names       
+ Global leakage  Scoped blocks      
+ Reusability     Independent blocks 
+ Readability     Self-explanatory   
+ Refactoring     Safe               
+
+
+
+
+
+
+
+

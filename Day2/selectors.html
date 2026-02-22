@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css selectors</title>
+    <style>
+         div {
+            background-color: blue;
+        } 
+        
+        .red {
+            background-color: red;
+        }
+
+        #green {
+            background-color: green;
+        } 
+
+        /* child selector */ 
+        div > p {
+            color: green;
+            background-color: yellow;
+        }
+
+        /* Descendant selector  */ 
+        div  p {
+            color: green;
+            background-color: yellow;
+        }
+
+        /* Universal selector  */ 
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Pseudo selectors  */ 
+        a:visited {
+           color: brown;
+        }
+
+        a:active {
+            background-color: red;
+        }
+
+        p:first-child {
+            background-color: aqua;
+        }
+    </style>
+</head>
+<body>
+    <main class="one">
+        <p>I am first</p>
+        <p>I am second</p>
+    </main>
+    <div>
+        i am div 
+        <p>I am paragraph</p>
+    </div>
+
+    <div class="red">
+        im another div 
+    </div>
+
+    <div id="green">
+        i am 3rd div 
+    </div>
+
+    <a href="https://www.google.com">Go to google</a>
+</body>
+</html>

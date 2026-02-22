@@ -1,0 +1,22 @@
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+.feature-list li {
+  margin-bottom: 10px;
+  color: #555;
+}
+
+.pricing-card {
+  border-radius: 16px;
+  border: 1px solid #eee;
+  transition: 0.3s;
+}
+
+.pricing-card:hover {
+  transform: translateY(-5px);
+}
+
+.pricing-card.active {
+  border: 2px solid #dc3545;
+}

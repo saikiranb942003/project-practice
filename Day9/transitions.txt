@@ -1,0 +1,171 @@
+// CSS transitions 
+
+a transition smoothly chnages css property from one state to other 
+eg : normal -> hover 
+hidden -> visible 
+small -> large 
+
+-> transitions need a trigger (hover, focus, class change)
+
+element {
+    transition: property duration timing-function delay;
+
+}
+
+.button {
+    background: blue;
+    transition: background 0.3s ease;
+}
+
+.button:hover {
+    background: red;
+}
+
+multiple properties 
+
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+} 
+  
+// css animations 
+an animation runs automatically withot interaction usimng @keyframes
+
+@keyframes fadeIn {
+    from {
+        opacity:0;
+    }
+    to {
+        opacity:1;
+    }
+}
+
+.box {
+    animation: fadeIn 1s ease forwards;
+}
+
+Runs on page load
+Can loop
+Multi-step animations 
+
+Animation properties
+
+animation-name
+animation-duration
+animation-timing-function
+animation-delay
+animation-iteration-count
+animation-direction
+animation-fill-mode
+
+eg: 
+.box {
+  animation: fadeIn 1s ease forwards;
+}
+
+animation-fill-mode: 
+forwards      Keeps final state
+backwards      Applies initial
+both           Both
+
+animation-direction
+alternate
+reverse
+
+When to use animations
+Load effects
+Attention indicators
+Decorative effects
+
+// BOOTSTRAP TRANSITIONS & ANIMATIONS
+Bootstrap does NOT create new animation rules.
+It uses:
+CSS transitions
+Utility classes
+JavaScript toggling classes
+
+Bootstrap transition utility
+<div class="transition-all"></div>
+
+Common Bootstrap transition-related classes:
+.fade
+.collapse
+.show
+.modal
+.dropdown
+.carousel
+
+//Bootstrap .fade class
+
+<div class="alert alert-success fade show">
+success message 
+</div>
+
+How it works:
+.fade {
+  transition: opacity .15s linear;
+}
+.fade:not(.show) {
+  opacity: 0;
+}
+
+// Bootstrap modal animation
+
+<div class="modal fade" >
+
+.fade -> opacity transition
+.show -> added by JS
+
+// Bootstrap collapse animation
+<div class="collapse" id="menu">
+
+uses:
+transition: height .35s ease;
+
+Triggered via:
+<button data-bs-toggle="collapse" data-bs-target="#menu">
+
+Bootstrap Carousel (true animation)
+<div id="carouselExample" class="carsousel slide">
+
+uses:
+CSS transitions for slide
+JS timing
+
+// Creating custom animation with Bootstrap
+.fade-up {
+    animation: fadeUp 0.6s ease forwards;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+         transform: translateY(20px);
+    }
+
+    to {
+        opacity:1;
+        transform: translateY(0);
+    }
+}
+
+<div class="card fade-up"></div>
+
+// Best practices
+Prefer transform & opacity
+Keep durations under 0.5s
+Use transitions for interaction
+Use animations for emphasis
+Don’t animate layout properties (width, height)
+
+Transitions = reaction
+Animations = behavior
+
+Loading indicator   Animation
+Card hover            Transition
+modal open         Bootstrap fade
+
+
+
+
+
+

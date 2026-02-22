@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Simple Semantic landing page" />
+    <title>Form validation</title>
+    <style>
+        body {
+            background-color: white;
+        }
+
+        header {
+            background-color: lightblue;
+            text-align: center;
+        }
+
+        nav a {
+            color: blue;
+            padding: 20px;
+        }
+
+        main {
+            margin: auto;
+
+        }
+
+        #signup {
+            background-color: lightblue;
+            padding: 10px;
+            
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            
+        }
+
+        #signup form {
+            width: 300px;
+            padding: 30px;
+            background: white;
+            border-radius: 8px;
+            
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1 >Simple semantic landing Page with Form validation</h1>
+        <nav aria-label="Main navigation">
+            <a href="#features">Features</a>
+            <a href="#signup">Sign Up</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <h1>Hero Section</h1>
+            <p>Heros help poor people who are needed help </p>
+        </section>
+
+        <section id="features">
+            <h2>Why choose Taskpro ?</h2>
+
+            <div class="features">
+                <article class="feature">
+                    <h3>Fast</h3>
+                    <p>Lightning fast task management.</p>
+                </article>
+
+                <article class="feature">
+                    <h3>Secure</h3>
+                    <p>Your data is fully protected.</p>
+                </article>
+
+                <article class="feature">
+                    <h3>Easy</h3>
+                    <p>Simple and user-friendly interface.</p>
+                </article>
+            </div>
+        </section>
+      <hr >
+        <section id="signup">
+            <h2>Sign Up</h2>
+
+            <form id="signupForm">
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" required minlength="3" placeholder="Enter your full name" /> <br ><br >
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" required placeholder="example@gmail.com" /><br ><br>
+    
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone" required pattern="[0-9]{10}" placeholder="10 digit mobile number" > <br><br>
+               
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" required minlength="6" placeholder="password"/><br ><br>
+               
+                <label for="confirmPassword">Confirm Password:</label>
+                <input type="password" id="confirmPassword" name="confirmPassword" required minlength="6" placeholder="Re-enter password" ><br><br>
+
+                <label  >Gender: </label>
+                <input type="radio" id="male" name="gender" value="male" required />
+                <label for="male">Male</label> 
+
+                <input type="radio" id="female" name="gender" value="female" >
+                <label for="female" >Female</label>
+
+                <input type="radio" id="other" name="gender" value="other">
+                <label for="other" >Other</label> <br><br>
+
+                <label for="country" >Country:</label>
+                <select id="country" name="country" required >
+                    <option value="">Select your country</option>
+                    <option value="india">India</option>
+                    <option value="usa">USA</option>
+                    <option value="uk">UK</option>
+                    <option value="canada">Canada</option>
+                </select> <br><br>
+
+                <input type="checkbox" id="terms" name="terms" required>
+                <label for="terms">
+                    I agree to the terms and conditions
+                </label> <br><br>
+                <button type="submit">Sign Up</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>@ 2026 Taskpro. All rights reserved </p>
+    </footer>
+</body>
+
+</html>
